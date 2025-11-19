@@ -1,2 +1,1 @@
-# readme-example
-Αποθετήριο README.md
+# Example of README.md
